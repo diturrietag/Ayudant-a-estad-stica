@@ -50,3 +50,6 @@ rsconnect/
 
 #template
 *.rar
+
+#DS
+.DS_Store
