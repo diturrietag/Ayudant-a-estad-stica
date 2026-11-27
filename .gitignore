@@ -51,5 +51,5 @@ rsconnect/
 #template
 *.rar
 
-#DS
+#DS de mac
 .DS_Store
