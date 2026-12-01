@@ -71,6 +71,7 @@ datos$ossandon <- ifelse(datos$eval_act_pol_1_fa %in% c(-8, -9, 6), NA, datos$ev
 table(datos$kast, useNA = "ifany")
 table(datos$ossandon, useNA = "ifany")
 
+
 # d) Por que el 6 tambien pasa a NA (2 puntos)
 # >> Porque "No conoce" no es una opinion sobre la persona: no
 # >> es un punto mas de la escala que va de muy negativa (1) a
